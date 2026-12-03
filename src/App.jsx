@@ -1,4 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import { ScheduleProvider } from './context/ScheduleContext';
 import { useSchedule } from './context/useSchedule';
 import { parseSharePayload } from './utils/plan';
@@ -298,6 +299,7 @@ export default function App() {
   return (
     <ScheduleProvider>
       <AppContent />
+      <SpeedInsights />
     </ScheduleProvider>
   );
 }
